@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F4F1EA"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#1F3D2B"/>
+  <rect x="0" y="618" width="1200" height="12" fill="#C8552B"/>
+
+  <circle cx="150" cy="290" r="64" fill="none" stroke="#1F3D2B" stroke-width="4"/>
+  <path d="M150 226 C166 270, 166 310, 150 354" stroke="#1F3D2B" stroke-width="3" fill="none"/>
+  <path d="M214 230 C196 258, 196 322, 214 350" stroke="#C8552B" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <text x="260" y="300" font-family="Georgia, serif" font-size="92" font-weight="300" fill="#1F3D2B">Northern Current</text>
+  <text x="264" y="350" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#C8552B" letter-spacing="6">SPECIALTY COFFEE — BERGEN, NORWAY</text>
+
+  <text x="80" y="470" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#4E5549">Small-lot coffee roasted on the Norwegian coast since 2014.</text>
+  <text x="80" y="515" font-family="'Courier New', monospace" font-size="16" fill="#8B917F" letter-spacing="2">FISH WAREHOUSE NO. 7 · VÅGEN · EST. 2014</text>
+</svg>
