@@ -254,6 +254,7 @@ ul { list-style: none; }
   display: flex;
   align-items: flex-end;
   padding-top: 68px;
+  isolation: isolate;
 }
 
 .hero-media {
@@ -574,6 +575,7 @@ ul { list-style: none; }
   position: relative;
   padding: 0;
   overflow: hidden;
+  isolation: isolate;
 }
 
 .band-media {
