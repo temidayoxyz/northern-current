@@ -95,7 +95,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Northern Current AS · Org. 913 482 117</span>
+      <span class="footer-copy">© 2026 Northern Current AS, Org. 913 482 117</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/northern-current" target="_blank" rel="noopener noreferrer" aria-label="Northern Current on GitHub">
         ${GH_ICON} temidayoxyz/northern-current
       </a>
