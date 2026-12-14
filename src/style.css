@@ -341,6 +341,102 @@ ul { list-style: none; }
 
 .btn-outline-light:hover { background: var(--paper); color: var(--green); }
 
+/* ── Homepage paper split (hero--paper-split only, interior pages unchanged) ── */
+
+.hero--paper-split {
+  display: grid;
+  grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+  min-height: 100svh;
+  padding-top: 68px;
+  background: var(--paper);
+  align-items: stretch;
+}
+
+.hero--paper-split::after { display: none; }
+
+.hero--paper-split .hero-media {
+  position: relative;
+  inset: auto;
+  z-index: 1;
+  grid-column: 2;
+  grid-row: 1;
+  min-height: 100%;
+}
+
+.hero--paper-split .hero-media img { height: 100%; }
+
+.hero--paper-split .hero-copy {
+  grid-column: 1;
+  grid-row: 1;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+  padding-bottom: clamp(2.5rem, 6vw, 5rem);
+  padding-left: max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad)));
+  padding-right: clamp(2rem, 4vw, 4.5rem);
+}
+
+.hero--paper-split .hero-copy h1 {
+  color: var(--ink);
+  font-size: clamp(2.75rem, 5.2vw, 4.5rem);
+  max-width: 13ch;
+}
+
+.hero--paper-split .hero-copy .lede {
+  color: var(--ink-soft);
+  max-width: 52ch;
+}
+
+.hero--paper-split .btn {
+  min-height: 44px;
+  align-items: center;
+}
+
+.hero--paper-split .btn-ghost {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.hero--paper-split .btn-ghost:hover {
+  border-color: var(--green-deep);
+  background: var(--green);
+  color: var(--paper);
+}
+
+.hero--paper-split .roast-ledger {
+  margin-top: clamp(2rem, 4vw, 3rem);
+  max-width: 560px;
+}
+
+@media (max-width: 860px) {
+  .hero--paper-split {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .hero--paper-split .hero-copy {
+    grid-column: 1;
+    grid-row: 1;
+    padding-left: var(--pad);
+  }
+
+  .hero--paper-split .hero-media {
+    grid-column: 1;
+    grid-row: 2;
+    height: clamp(260px, 42vh, 360px);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero--paper-split .roast-ledger div {
+    grid-template-columns: 104px 1fr;
+  }
+}
+
 /* ── Sections ── */
 
 .section { padding: clamp(4rem, 8vw, 7rem) 0; }
