@@ -4,10 +4,10 @@
   --surface: #FBF9F4;
   --ink: #1D231D;
   --ink-soft: #4E5549;
-  --ink-mute: #8B917F;
+  --ink-mute: #64685B;
   --green: #1F3D2B;
   --green-deep: #162C1F;
-  --ember: #C8552B;
+  --ember: #B44D27;
   --ember-hover: #A9441F;
   --rule: #D8D3C6;
   --serif: 'Spectral', Georgia, serif;
@@ -842,7 +842,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: rgba(244, 241, 234, 0.5);
+  color: rgba(244, 241, 234, 0.55);
 }
 
 .gh-link {
